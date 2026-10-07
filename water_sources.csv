@@ -1,0 +1,20 @@
+ID,Source_Name,Type,Location,Commune,pH,Conductivity_uS_cm,Temp_C,Discharge_or_Depth,Date
+11,Dumay,Spring,Campeche,Cul-de-Sac,9.5,2049.4,29.0,57.0,1982-10-28
+12,Campeche,Spring,Beauge,Cul-de-Sac,7.1,370.0,25.5,37.0,1985-01-11
+14,Sce. Madame,Spring,La Source,Cul-de-Sac,6.4,300.0,24.0,9.5,1985-02-06
+20,Zabette,Spring,Lilavois,Cul-de-Sac,7.8,400.0,26.0,31.0,1985-01-17
+22,Puantes,Spring,Sources Puantes,Cul-de-Sac,6.6,5000.0,32.0,1.0,1984-12-01
+41,Freres,Spring,Freres,Petion-Ville,6.0,530.0,26.0,3.8,1986-11-26
+102,Usine Nadal 1,Borehole / Well,Pont Casse,Cul-de-Sac,8.2,1180.0,26.5,10.0,1985-01-09
+106,Jean Theart,Borehole / Well,Bon Repos,Cul-de-Sac,8.7,350.0,26.7,19.0,1980-06-17
+109,HASCO Sibert B3,Borehole / Well,Morpeau,Cul-de-Sac,8.7,481.0,32.0,10.0,1980-06-18
+126,HASCO Sibert A7,Borehole / Well,Ecole de Sibert,Cul-de-Sac,8.3,385.0,30.0,5.0,1980-06-27
+200,HASCO Lamartiniere 3,Borehole / Well,Lamartiniere,Cul-de-Sac,8.3,705.0,26.0,15.0,1980-09-18
+218,HASCO Duvivier,Borehole / Well,Duvivier,Cul-de-Sac,8.0,230.0,28.0,11.0,1983-09-28
+256,Gustave Placide,Borehole / Well,Cazeau,Cul-de-Sac,7.1,1200.0,28.0,25.0,1982-01-15
+323,HASCO Vaudreuil 3,Borehole / Well,Vaudreuil,Cul-de-Sac,7.9,1020.0,30.0,39.0,1976-09-16
+353,Coop Boutin,Borehole / Well,Boutin,Cul-de-Sac,6.5,4050.0,29.5,36.0,1985-01-22
+452,Play Ball,Borehole / Well,Haile Selassie,Cul-de-Sac,7.0,4600.0,28.0,41.0,1982-11-04
+460,SNG P1,Borehole / Well,Merger-Boucanbrou,Cul-de-Sac,7.8,5000.0,28.0,6.0,1985-01-31
+1057,Chambrun,Borehole / Well,Chambrun,Cul-de-Sac,8.3,245.0,28.3,0.0,1986-02-12
+
